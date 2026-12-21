@@ -6,6 +6,7 @@ import Student from './components/Student';
 import studentList from './storage/staticStudents.js';
 import DynamicStudent from './components/DynamicStudent';
 import Survey from './components/Survey';
+import Lightbulb from './components/Lightbulb.jsx';
 import Footer from './components/Footer';
 
 /*
@@ -29,6 +30,7 @@ function App() {
           <DynamicStudent {...notGraduated}/>
           </>)}
         {page === "survey" && <Survey />}
+        {page === "lightbulb" && <Lightbulb/>}
         <Services />
         
         
