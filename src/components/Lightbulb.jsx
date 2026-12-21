@@ -8,7 +8,7 @@ function Lightbulb(){
         setLightbulbState(prev => prev? false:true);
     };
     return <>
-      <button onClick={handleClick}>Turn {lightbulbState ? 'off':'on'}</button>
+      <button onClick={handleClick} className="m-3">Turn {lightbulbState ? 'off':'on' }</button>
       <div className={`container ${lightbulbState ? "night" : ""}`}>
       <div className="bulb-light">
         <div id="light" />
