@@ -74,6 +74,20 @@
   border-radius: 999px 400px;
 }
 
+.cracked {
+  position: absolute;
+  top: 40px;
+  left: 90px;
+  width: 120px;
+  height: 220px;
+  background: linear-gradient(to bottom, #222, #555);
+  /* gezackte, schmale Linie von oben nach unten */
+  clip-path: polygon(
+    51% 0, 58% 18%, 47% 30%, 61% 48%, 49% 62%, 59% 80%, 52% 100%,
+    48% 100%, 53% 80%, 43% 62%, 55% 48%, 41% 30%, 52% 18%, 45% 0
+  );
+}
+
 .bulb-middle-1 {
   margin: -75px auto 0 auto;
   width: 190px;
