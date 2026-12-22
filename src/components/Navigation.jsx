@@ -5,6 +5,7 @@ const pages = [
   { label: "Student", value: "students" },
   { label: "Survey", value: "survey" },
   { label: "Lightbulb", value: "lightbulb" },
+  { label: "Contact", value: "contact" },
 ];
 
 function Navigation({ setPage }) {
